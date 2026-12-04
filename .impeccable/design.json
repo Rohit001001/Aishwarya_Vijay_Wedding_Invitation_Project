@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-16T08:53:40Z",
+  "title": "Design System: Aishwarya & Vijay Kumar Royal Wedding",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Imperial Vermillion Maroon",
+        "canonical": "#8B1E2D",
+        "tonalRamp": ["#26090F", "#42131E", "#521723", "#6E1F2E", "#8B1E2D", "#B8324D", "#DC6C82", "#FDF2F4"]
+      },
+      "gold-metallic": {
+        "role": "secondary",
+        "displayName": "Temple Gold & Brass",
+        "canonical": "#D4AF37",
+        "tonalRamp": ["#3C2B0E", "#654C21", "#7A5E23", "#947525", "#B5965A", "#D4AF37", "#E1C461", "#FDFBF2"]
+      },
+      "haldi-amber": {
+        "role": "tertiary",
+        "displayName": "Haldi Turmeric & Marigold",
+        "canonical": "#F59E0B",
+        "tonalRamp": ["#78350F", "#92400E", "#B45309", "#D97706", "#F59E0B", "#FBBF24", "#FDE68A", "#FEF3C7"]
+      },
+      "neutral-bg": {
+        "role": "neutral",
+        "displayName": "Sacred Sandalwood Cream",
+        "canonical": "#FAF7F2",
+        "tonalRamp": ["#2D050B", "#4A0E17", "#B59765", "#CAB180", "#DECBA3", "#EDE0C5", "#F6EFE0", "#FAF7F2"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display (Playfair)", "purpose": "Grand couple names and milestone titles." },
+      "headline": { "displayName": "Headline (Playfair)", "purpose": "Ceremonial section titles." },
+      "title": { "displayName": "Title (Cinzel)", "purpose": "Sacred mantras, Kuladevatas, and card headers." },
+      "body": { "displayName": "Body (Plus Jakarta Sans)", "purpose": "Clear, readable logistical information and bios." },
+      "label": { "displayName": "Label (Cinzel)", "purpose": "Uppercase badges, buttons, and timestamps." }
+    },
+    "shadows": [
+      { "name": "royal-card", "value": "0 4px 6px -1px rgba(110, 31, 46, 0.05), 0 12px 24px -4px rgba(110, 31, 46, 0.1)", "purpose": "Resting elevation for cards." },
+      { "name": "gold-glow", "value": "0 0 25px rgba(212, 175, 55, 0.45)", "purpose": "Ambient illumination for sacred emblems and active buttons." },
+      { "name": "gold-glow-intense", "value": "0 0 50px rgba(212, 175, 55, 0.7)", "purpose": "Sanctum inner halo reveal." }
+    ],
+    "motion": [
+      { "name": "ease-spring", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Smooth physics-based easing for door parting and 3D card flips." },
+      { "name": "duration-standard", "value": "0.4s", "purpose": "Button and badge hover micro-interactions." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Royal Gold Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main call-to-action for calendar sync and Google Maps navigation.",
+      "html": "<button class=\"ds-btn-gold\"><span>ADD TO GOOGLE CALENDAR</span></button>",
+      "css": ".ds-btn-gold { background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 50%, #B5965A 100%); color: #42131E; font-family: 'Cinzel', serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; padding: 14px 28px; border-radius: 9999px; border: 1px solid #FFF8D6; box-shadow: 0 4px 15px rgba(212, 175, 55, 0.35); cursor: pointer; transition: transform 0.2s, box-shadow 0.2s; } .ds-btn-gold:hover { transform: scale(1.02); box-shadow: 0 0 25px rgba(212, 175, 55, 0.55); }"
+    },
+    {
+      "name": "Secondary Parchment Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary action for Apple/Outlook .ics download and location sharing.",
+      "html": "<button class=\"ds-btn-secondary\"><span>APPLE / OUTLOOK (.ICS)</span></button>",
+      "css": ".ds-btn-secondary { background: #FFFFFF; color: #42131E; font-family: 'Cinzel', serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; padding: 14px 24px; border-radius: 9999px; border: 2px solid #D4AF37; cursor: pointer; transition: background 0.2s, transform 0.2s; } .ds-btn-secondary:hover { background: #FAF7F2; transform: scale(1.02); }"
+    },
+    {
+      "name": "Sacred Badge / Chip",
+      "kind": "chip",
+      "refersTo": "badge-royal",
+      "description": "Small ceremonial tag for events, muhurat indicators, and invocations.",
+      "html": "<span class=\"ds-chip-royal\">AUSPICIOUS MUHURAT</span>",
+      "css": ".ds-chip-royal { display: inline-block; background: #6E1F2E; color: #F3E5AB; font-family: 'Cinzel', serif; font-size: 11px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; padding: 6px 14px; border-radius: 9999px; border: 1px solid #D4AF37; box-shadow: 0 2px 6px rgba(0,0,0,0.15); }"
+    },
+    {
+      "name": "Elevated Ceremony Card",
+      "kind": "card",
+      "refersTo": "card-elevated",
+      "description": "Primary container for itinerary ceremonies and couple stories.",
+      "html": "<div class=\"ds-card-royal\"><h4 class=\"ds-card-title\">Vivah Sanskar</h4><p class=\"ds-card-sub\">Sunday, 13th December 2026</p></div>",
+      "css": ".ds-card-royal { background: #FFFFFF; border: 2px solid #D4AF37; border-radius: 24px; padding: 28px; box-shadow: 0 4px 6px -1px rgba(110, 31, 46, 0.05), 0 12px 24px -4px rgba(110, 31, 46, 0.1); } .ds-card-title { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: #42131E; margin: 0 0 6px 0; } .ds-card-sub { font-family: 'Cinzel', serif; font-size: 12px; color: #B5965A; font-weight: 600; letter-spacing: 0.1em; margin: 0; }"
+    },
+    {
+      "name": "Golden Wax Seal",
+      "kind": "custom",
+      "refersTo": "wax-seal",
+      "description": "Tactile circular emblem on the 3D Save The Date card.",
+      "html": "<div class=\"ds-wax-seal\"><span>A &amp; V</span></div>",
+      "css": ".ds-wax-seal { width: 56px; height: 56px; border-radius: 50%; background: radial-gradient(circle, #D4AF37 0%, #B5965A 70%, #7A5E23 100%); border: 2px solid #FFF8D6; box-shadow: 0 0 20px rgba(212, 175, 55, 0.6); display: flex; align-items: center; justify-content: center; color: #2D050B; font-family: 'Cinzel', serif; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Temple Sanctum",
+    "overview": "The visual world evokes standing directly before the sacred sanctum sanctorum of an ancient South Indian temple at golden hour. Architecture, light, and materiality lead: carved marble facades, symmetrical colonnades, glistening reflecting courtyards, and molten gold leaf inscriptions. It treats the digital invitation as a sacred royal proclamation rather than a generic party page.\n\nThe design is grounded in reverence, dignity, and celebratory warmth. Rich imperial maroon anchors the sacred background, while radiant metallic golds convey divine auspiciousness. Delicate sandalwood parchment softens reading zones, ensuring that long lineages, Vedic shlokas, and ceremony details remain effortless to read on any smartphone.",
+    "keyCharacteristics": [
+      "Architectural Symmetry: Balanced double doors, twin shikhara spires, centered portals, and mirrored royal portrait badges.",
+      "Molten Gold Embellishment: Multi-stop metallic gold foil typography and fine double-wire brass filigree borders.",
+      "Ceremonial Typography Pairing: Sacred Devanagari calligraphy and Cinzel lapidary capitals juxtaposed with classical Playfair serif and modern sans body copy.",
+      "Organic Festivity: Softly drifting marigold and rose petals rendered at a steady 60fps across canvas layers."
+    ],
+    "rules": [
+      {
+        "name": "The Auspicious Gold Rule",
+        "body": "Gold is never flat or muddy. Whenever used for prominent typography or borders, gold must include a multi-stop highlight or a luminous ambient glow to replicate genuine beaten gold leaf.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sacred Contrast Rule",
+        "body": "Body text is never set in pale yellow on white; all functional details, times, and phone numbers must meet WCAG AAA contrast in deep maroon against sandalwood backgrounds.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sacred Inscription Rule",
+        "body": "All Sanskrit invocations and Panchanga declarations must be wrapped in dignified Cinzel or serif framing with generous letter-spacing, never compressed into generic body text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sanctum Depth Rule",
+        "body": "Interactive elements must preserve true 3D transform depth with spring physics rather than abrupt linear scale snaps.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do preserve the exact spelled names of elders, grandparents, and parents as printed on the original card.",
+      "Do provide direct, single-tap navigation links for Google Maps on every venue mention.",
+      "Do maintain smooth spring physics (useSpring) on scroll-driven portal animations.",
+      "Do allow guests to pause or toggle falling petals and background music at will."
+    ],
+    "donts": [
+      "Don't use cold synthetic blues, neons, or high-tech purple gradients.",
+      "Don't use asymmetrical door splitting where one half contains sky and the other contains architecture.",
+      "Don't obscure critical schedule information (date, time, venue) inside unreadable cursive scripts.",
+      "Don't fabricate dates or venues; all data must flow strictly from weddingData.ts."
+    ]
+  }
+}

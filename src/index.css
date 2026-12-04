@@ -1,0 +1,135 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    background-color: #FAF7F2;
+    color: #26090F;
+    overflow-x: hidden;
+    text-wrap: pretty;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+
+  /* Custom Royal Gold Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #2D050B;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #F3E5AB 0%, #D4AF37 50%, #8B1E2D 100%);
+    border-radius: 8px;
+    border: 2px solid #2D050B;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #F3E5AB 0%, #E6CA65 50%, #B8324D 100%);
+  }
+}
+
+/* Luxury Gold Foil Text */
+.gold-foil-text {
+  background: linear-gradient(
+    135deg,
+    #FFF8D6 0%,
+    #F3E5AB 25%,
+    #D4AF37 50%,
+    #AA8020 75%,
+    #F7E7A9 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.4));
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #F3E5AB 0%, #D4AF37 40%, #B5965A 70%, #E6CA65 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.maroon-text-gradient {
+  background: linear-gradient(135deg, #8B1E2D 0%, #6E1F2E 60%, #42131E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Royal Indian Jaali Lattice Texture */
+.bg-jaali-pattern {
+  background-color: #FAF7F2;
+  background-image: radial-gradient(#D4AF37 0.8px, transparent 0.8px), radial-gradient(#8B1E2D 0.8px, #FAF7F2 0.8px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+  background-opacity: 0.04;
+}
+
+.bg-royal-damask {
+  background-color: #2D050B;
+  background-image: radial-gradient(circle at 50% 50%, rgba(212, 175, 55, 0.12) 0%, transparent 70%);
+}
+
+/* Gold Border & Box Shadows */
+.royal-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(212, 175, 55, 0.45);
+  box-shadow: 
+    0 4px 6px -1px rgba(110, 31, 46, 0.05),
+    0 12px 24px -4px rgba(110, 31, 46, 0.1),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.8);
+  position: relative;
+}
+
+.royal-card-elevated {
+  background: #FFFFFF;
+  border: 2px solid #D4AF37;
+  box-shadow: 
+    0 10px 30px -5px rgba(110, 31, 46, 0.2),
+    0 0 20px rgba(212, 175, 55, 0.2),
+    inset 0 0 0 1px rgba(212, 175, 55, 0.3);
+}
+
+.gold-glow {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.5);
+}
+
+.gold-glow-intense {
+  box-shadow: 0 0 50px rgba(212, 175, 55, 0.7), 0 0 100px rgba(212, 175, 55, 0.45);
+}
+
+/* Shimmer Animation */
+@keyframes shimmerPass {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(200%); }
+}
+
+.animate-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.animate-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transform: translateX(-100%);
+  animation: shimmerPass 3.5s infinite;
+}
+
+/* 3D Perspective Setup */
+.perspective-container {
+  perspective: 1200px;
+  perspective-origin: center center;
+}
